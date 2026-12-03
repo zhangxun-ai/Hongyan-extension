@@ -24,9 +24,7 @@
 
 红研是一款桌面浏览器插件，适合寻找选题、研究对标账号和积累创作资料的内容创作者。在平台页面上筛选与选择作品，按需分析账号、获取逐字稿或解读内容，再导出或保存到自己的资料库。
 
-> **Chrome 应用商店与 Microsoft Edge 加载项均已公开发布 26.11.28.1。** 小红书和抖音批量导出可附带首屏评论，侧栏支持预览和连续浏览作品。
->
-> [安装 Chrome 版](https://chromewebstore.google.com/detail/pjdbnlfpofkgcglogmdgplamgabooceo) · [安装 Edge 版](https://microsoftedge.microsoft.com/addons/detail/hongyan-%E2%80%94-content-researc/gbdlhnjghmnfhcmndcpjnhbgnfiojdfn?hl=zh-CN) · [本版更新说明](https://github.com/zhangxun-ai/Hongyan-extension/releases/tag/v26.11.28.1) · [离线安装与历史版本](docs/downloads.md)
+> [安装 Chrome 版](https://chromewebstore.google.com/detail/pjdbnlfpofkgcglogmdgplamgabooceo) · [安装 Edge 版](https://microsoftedge.microsoft.com/addons/detail/gbdlhnjghmnfhcmndcpjnhbgnfiojdfn) · [最新版本与更新说明](https://github.com/zhangxun-ai/Hongyan-extension/releases/latest) · [离线安装与历史版本](docs/downloads.md)
 
 ## 主要功能
 
@@ -35,8 +33,8 @@
 | **寻找选题** | 从首页榜单浏览已加载作品，或用双平台「关键词洞察」研究选题方向、对标账号和长尾需求。可导出 CSV 词表与 HTML 词图。 |
 | **筛选作品** | 按日期、图文／视频类型收窄列表，用粉丝上限和点赞下限寻找低粉高赞作品。 |
 | **研究对标账号** | 在关键词洞察中找对标账号，或通过「对标监控 → 按领域找博主」发现候选。可分析已加载作品的互动表现，对比同平台账号，或并排查看 2–3 篇作品。 |
-| **拆解单篇内容** | 在作品详情点击「拆解这篇」，查看作品结构、表达方式和评论需求，按需复制或下载报告。需配置自己的 DeepSeek API Key。 |
-| **获取视频逐字稿** | 选择本地 Whisper 或豆包云端转录，导出 TXT、Markdown 和 SRT 字幕（SRT 需有效时间轴）；已取得的逐字稿可复用。 |
+| **拆解单篇内容** | 在作品详情点击「拆解这篇」，查看作品结构、表达方式和评论需求，按需复制或下载报告。可选择红研积分或按权益配置自备 DeepSeek API Key。 |
+| **获取视频逐字稿** | 可用红研积分进行官方云转录，也可按权益选择本地 Whisper 或自备豆包 Key。支持 TXT、Markdown 和 SRT（SRT 需有效时间轴），已取得的逐字稿可复用。 |
 | **保存创作资料** | 下载 CSV、HTML 研读，或保存到飞书多维表格、Obsidian。详情页可单独下载可取得的图片和视频。 |
 | **整理评论** | 两平台批量保存 2–30 篇时，可为 CSV、HTML 研读、飞书和 Obsidian 附带首屏评论。详情页可单独导出评论 CSV。 |
 | **查看保存任务** | 从侧栏查看下载和保存进度、结果与可重试的缺项。 |
@@ -94,8 +92,8 @@
 - **免费与专业权益**。小红书和抖音均可免登录浏览、筛选及单篇本地下载，也可查看已有结果。批量本地下载、飞书与 Obsidian 保存、关键词洞察、账号研究、独立评论 CSV、新转录与 AI 拆解需专业版。已有永久授权继续有效。当前套餐、价格与续费方式见[官网套餐与价格](https://extensions.zhangxun.org/hongyan/purchase/)。
 - **账号登录**：通过 Google 或邮箱验证码登录并恢复专业权益。Google 仅请求基础身份权限，不读取 Gmail 或 Google Drive；采集资料与 API Key 不随账号上传。
 - **本地 Whisper**：新任务需有效专业权益、独立助手和模型，使用本机算力，不产生云端转录接口费用；不会自动切换到付费云端。Apple Silicon Mac 已有实机验证，其他桌面系统仍需分别验证。
-- **云端转录与内容解读**：自行配置豆包／DeepSeek 服务，费用由对应服务商收取。新增云端转录需确认；内容解读仅在主动点击后调用，重新解读会再次请求模型。
-- **数据去向**：选择云端转录时，媒体材料提交给对应转录服务；内容解读会将所用正文、逐字稿、图片／关键帧及评论样本发送给 DeepSeek，具体取决于模型与可用材料。Pro 仅分析文字。
+- **云端转录与内容解读**：红研积分按实际音频时长或 AI 用量结算。使用自备 Key 时，费用由对应服务商收取。新增云端转录先确认报价，重新解读会再次请求模型。
+- **数据去向**：使用红研积分时，所选任务的必要材料由红研服务转交给对应服务商。使用自备 Key 时，红研直接请求所选服务。详见 [隐私说明](https://extensions.zhangxun.org/hongyan/privacy/)。
 - **密钥与结果**：服务密钥保存在本机扩展中，不写入网页或导出。已完成解读按作品与模型保留最新成功结果，重开直接复用；结果需主动复制或下载，不自动写入飞书／Obsidian。
 
 ## 使用边界与帮助
