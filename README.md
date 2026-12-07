@@ -42,7 +42,7 @@
 
 ## 连接 Claude Code / Codex / WorkBuddy（本地 stdio MCP）
 
-红研专业版内置了纯 Python 3 标准库编写的本地桥接助手（`hongyan-agent-bridge`，零第三方依赖），通过 Chrome Native Messaging（`com.hongyan.agent`）和本机 `0600` 权限 Unix Domain Socket（不监听任何公网或局域网端口）把当前真实浏览器会话安全暴露给本地 Coding Agent。
+红研本地桥接与 stdio MCP Server 已独立开源至 **[`zhangxun-ai/hongyan-mcp`](https://github.com/zhangxun-ai/hongyan-mcp)**（MIT 协议、纯 Python 3 标准库、零第三方依赖），通过 Chrome Native Messaging（`com.hongyan.agent`）和本机 `0600` 权限 Unix Domain Socket（不监听任何公网或局域网端口）把当前真实浏览器会话安全暴露给 Claude Code、Codex、Cursor 与 WorkBuddy。
 
 - **现网已提供 8 个 MCP 工具**：`hongyan_status`、`hongyan_read_current_page`、`hongyan_search_sample`、`hongyan_keyword_suggest`、`hongyan_author_overview`、`hongyan_enrich_works`、`hongyan_read_library`、`hongyan_resume_task`；
 - **抗幻觉与预算护栏**：落盘生成高信噪比 `digest.md`（合并逐字稿、高赞评论与信息缺口 `gaps`），互动指标保留 `exact` / `approx` / `lower_bound` / `unknown` 精度标签；整批云端转录超限先返回 `CLOUD_ASR_CONFIRM_REQUIRED` 报价，人工确认后方可执行；
