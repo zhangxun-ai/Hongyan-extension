@@ -79,7 +79,7 @@
 
 在「设置 → AI Agent 连接」下载本机助手，按客户端指引完成连接。连接默认关闭，可随时断开。可以先让助手读取当前打开的一篇作品，列出原文、评论依据和缺失信息，再决定是否扩大采样。
 
-本机桥接助手和 stdio MCP 服务以 MIT 协议独立开源。安装、自检命令以及读取当前页、抽样搜索、查资料库等工具见 [hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp) 和 [配置教程](https://extensions.zhangxun.org/hongyan/ai-agent-mcp/)。
+本机桥接助手和 stdio MCP 服务以 MIT 协议独立开源。安装、自检命令以及读取当前页、抽样搜索、查资料库等工具见 [hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp)、[5 步配置教程](https://extensions.zhangxun.org/hongyan/ai-agent-mcp/) 和 [4 大实战对比案例（输入、有无 MCP 对比与可视化成品）](https://extensions.zhangxun.org/hongyan/mcp-cases/)。
 
 ## 使用边界与帮助
 
