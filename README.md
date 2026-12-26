@@ -75,11 +75,16 @@
 
 本地下载保存在电脑上。同步时，所选材料会发送到指定资料库。使用积分时，红研账号服务会把任务所需的内容转交给相应服务商。使用自备密钥时，扩展直接请求所选服务。功能使用统计默认关闭。[隐私说明与合作服务商](https://license.zhangxun.org/privacy/)
 
-## 连接 Claude Code、Codex 或 WorkBuddy
+## 用 DeepSeek Harness、TRAE、豆包工作电脑版或 WorkBuddy 分析博主
 
-在「设置 → AI Agent 连接」下载本机助手，按客户端指引完成连接。连接默认关闭，可随时断开。可以先让助手读取当前打开的一篇作品，列出原文、评论依据和缺失信息，再决定是否扩大采样。
+在电脑上打开红研「设置 → 自动化与设备 → AI Agent 连接」。在线调研需要红研专业版。普通网页聊天和手机端无法直接连接这台电脑的助手。
 
-本机桥接助手和 stdio MCP 服务以 MIT 协议独立开源。安装、自检命令以及读取当前页、抽样搜索、查资料库等工具见 [hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp)、[5 步配置教程](https://extensions.zhangxun.org/hongyan/ai-agent-mcp/) 和 [4 大实战对比案例（输入、有无 MCP 对比与可视化成品）](https://extensions.zhangxun.org/hongyan/mcp-cases/)。
+- **扩展 26.12.26.2** 提供 23 款应用的接入指引。选好应用后按屏幕提示安装，豆包工作电脑版需要手动添加本地服务。
+- **仍在用 26.12.26.1** 时，点「下载助手并复制安装指引」，按原步骤安装。已有 `hongyan` 的用户先检查连接，无需重复添加。
+
+打开博主主页，向电脑上的 AI 发送「用红研看看这位博主最近 3 条作品，列出标题、发布日期和原帖链接。只看主页，不转录。」AI 平台可能消耗额度。连接默认关闭，可随时断开。
+
+[按应用查看安装和排查步骤](https://github.com/zhangxun-ai/hongyan-mcp/blob/main/README.zh-CN.md) · [图文教程](https://extensions.zhangxun.org/hongyan/ai-agent-mcp/) · [4 个实战案例](https://extensions.zhangxun.org/hongyan/mcp-cases/) · [开源 MCP 与 Skill（MIT）](https://github.com/zhangxun-ai/hongyan-mcp)
 
 ## 使用边界与帮助
 
